@@ -1,0 +1,56 @@
+GLOVE EMBEDDING COMPARISON REPORT
+SENTIMENT ANALYSIS EXPERIMENTS
+SUMMARY TABLE
+Configuration                  Embedding Dim        Accuracy       
+Baseline (No GloVe)            None                 80.99%         
+GloVe 50d                      50                   82.69%         
+GloVe 100d                     100                  83.74%         
+GloVe 200d                     200                  83.49%         
+GloVe 300d                     300                  82.53%         
+
+BEST CONFIGURATION
+Configuration: GloVe 100d
+Accuracy: 83.74%
+Results file: results_glove_100d.txt
+
+IMPROVEMENT OVER BASELINE
+Baseline accuracy: 80.99%
+
+GloVe 50d:
+  Accuracy: 82.69%
+  Improvement: +1.70 percentage points (+2.1% relative)
+
+GloVe 100d:
+  Accuracy: 83.74%
+  Improvement: +2.75 percentage points (+3.4% relative)
+
+GloVe 200d:
+  Accuracy: 83.49%
+  Improvement: +2.50 percentage points (+3.1% relative)
+
+GloVe 300d:
+  Accuracy: 82.53%
+  Improvement: +1.54 percentage points (+1.9% relative)
+
+
+FILES GENERATED
+
+Baseline (No GloVe):
+  Results: results_baseline_no_glove.txt
+  Model: checkpoint_baseline_no_glove.pt
+
+GloVe 50d:
+  Results: results_glove_50d.txt
+  Model: checkpoint_glove_50d.pt
+
+GloVe 100d:
+  Results: results_glove_100d.txt
+  Model: checkpoint_glove_100d.pt
+
+GloVe 200d:
+  Results: results_glove_200d.txt
+  Model: checkpoint_glove_200d.pt
+
+GloVe 300d:
+  Results: results_glove_300d.txt
+  Model: checkpoint_glove_300d.pt

@@ -1,77 +1,31 @@
-# ================================
-# Python build and runtime files
-# ================================
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Byte-compiled / optimized / DLL files
-*.so
-*.dll
-*.dylib
-*.pyd
-
-# ================================
-# Virtual environments
-# ================================
+# Environments, caches, and editor files
 .venv/
 venv/
-env/
-ENV/
+__pycache__/
+*.py[cod]
+.pytest_cache/
 .ipynb_checkpoints/
-*.ipynb_checkpoints
-
-# ================================
-# Logs and temporary files
-# ================================
-*.log
-*.tmp
-*.swp
-*.swo
+.env
 .DS_Store
+Thumbs.db
 
-# ================================
-# Output and model artifacts
-# ================================
-checkpoints/
-runs/
-outputs/
+# Datasets and derived data (course-provided CSV files are not distributed)
+training_raw_data.csv
+test_raw_data.csv
+training_data.csv
+test_data.csv
+vocabulary.json
+*.npy
+*.npz
+
+# Downloaded pretrained embeddings and model checkpoints
+glove.6B/
 *.pt
 *.pth
 *.ckpt
 
-# ================================
-# Data and large external files
-# ================================
-data/raw/
-data/tmp/
-*.zip
-*.tar.gz
-*.rar
-
-# Exclude large pre-trained embeddings
-glove/
-
-# Exclude processed training/test CSVs
-data/training_data.csv
-data/test_data.csv
-
-# ================================
-# IDE / Editor specific
-# ================================
-.vscode/
-.idea/
-*.sublime-project
-*.sublime-workspace
-
-# ================================
-# OS-specific files
-# ================================
-Thumbs.db
-ehthumbs.db
-desktop.ini
-
-# ================================
-# Jupyter notebook cache
-# ================================
-.ipynb_checkpoints
+# Generated run artifacts: the historical submitted results in results/ are tracked
+/test_results.txt
+/comparison_report.txt
+/results_*.txt
+*.log

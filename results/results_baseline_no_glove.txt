@@ -1,0 +1,17 @@
+
+SENTIMENT ANALYSIS TEST RESULTS
+
+Accuracy: 80.99%
+
+Confusion Matrix:
+
+                    Predicted
+                Negative  Positive
+Actual Negative     3873     1187
+       Positive      714     4226
+
+Detailed Metrics:
+
+Precision: 0.7807
+Recall:    0.8555
+F1 Score:  0.8164
