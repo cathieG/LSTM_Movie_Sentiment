@@ -1,7 +1,9 @@
 # Movie Review Sentiment Classification with LSTM and GloVe
 
 **CSCI 680: Deep Learning**
+
 **Project Date: November 2025**  
+
 **Contributors: Cathy Gao and Cepher Onano**
 
 ## Overview
